@@ -39,11 +39,11 @@
   },
   "scripts": {
     "test": "node --test",
-    "package": "vsce package --no-dependencies --skip-license"
+    "package": "vsce package --no-dependencies"
   },
   "devDependencies": {
     "@vscode/vsce": "4.1.1",
     "markdown-it": "15.2.1"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

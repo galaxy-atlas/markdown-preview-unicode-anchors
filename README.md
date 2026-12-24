@@ -37,3 +37,7 @@ Tested with the built-in Markdown preview in VS Code 1.151.1. The extension reli
 ## Development
 
 Use Node.js 22.14 or newer. Run `npm ci`, `npm test` and `npm run package` to build the VSIX. To check navigation in VS Code, start an Extension Development Host with `code --extensionDevelopmentPath=.` from the repository root and follow the example above.
+
+## License
+
+[MIT](https://github.com/galaxy-atlas/markdown-preview-unicode-anchors/blob/main/LICENSE)
