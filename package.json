@@ -1,0 +1,49 @@
+{
+  "name": "markdown-preview-unicode-anchors",
+  "displayName": "Markdown Preview Unicode Anchors",
+  "publisher": "galaxy-atlas",
+  "version": "0.1.0",
+  "description": "Jump to Chinese, Japanese, Korean and other Unicode headings across files in VS Code’s built-in Markdown preview.",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "contributes": {
+    "markdown.markdownItPlugins": true
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "markdown",
+    "preview",
+    "unicode",
+    "anchors",
+    "中文"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/galaxy-atlas/markdown-preview-unicode-anchors.git"
+  },
+  "homepage": "https://github.com/galaxy-atlas/markdown-preview-unicode-anchors#readme",
+  "bugs": {
+    "url": "https://github.com/galaxy-atlas/markdown-preview-unicode-anchors/issues"
+  },
+  "scripts": {
+    "test": "node --test",
+    "package": "vsce package --no-dependencies --skip-license"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1",
+    "markdown-it": "15.2.1"
+  },
+  "license": "UNLICENSED"
+}
